@@ -12,6 +12,8 @@ Para que se vea más claro, traigo dos ejemplos de hibridación: por un lado Air
 
 Airbnb es una plataforma, que funciona tanto en móvil como en web, en la cual conecta a viajeros con anfitriones. Los anfitriones ofrecen sus propiedades (que pueden ser apartamentos enteros, habitaciones, estudios....) a huéspedes en lo que normalmente son estancias cortas. Esto hace de Airbnb la alternativa perfecta a los hoteles tradicionales. Esto también hace que puedas hacer negocio de tus propiedades
 
+![image alt]( https://github.com/Aitorsampedro/PEC3_Manovich_Reloaded/blob/8ecf4c78a18c1ff8c6e47ac5e3f107d492febb22/WhatsApp%20Image%202025-12-17%20at%2019.42.16.jpeg )
+
 ### Análisis de la hibridación
 
 Cuando navegas por Airbnb, descubres que la ciudad se vuelve "buscable" y "filtrable", ya que el software ha transcodificado la ciudad física en una base de datos navegable.
@@ -23,12 +25,15 @@ Para mí, Airbnb en un perfecto ejemplo de hibridación porque combina las sigui
  
  - E-commerce: El software hace que los procesos tradicionales (reservas, contratos, pagos) se automaticen integrando carrito de la compra, la pasarela de pagos y el flujo de reserva inmediato.
 
+![image alt](https://github.com/Aitorsampedro/PEC3_Manovich_Reloaded/blob/8ecf4c78a18c1ff8c6e47ac5e3f107d492febb22/WhatsApp%20Image%202025-12-17%20at%2019.42.17.jpeg)
 
 ### Conclusión
 
 Desde la perspectiva de Lev Manovich, Airbnb no puede entenderse únicamente como una plataforma digital de alquiler turístico, sino como un medio híbrido nacido del software. No se limita a digitalizar un proceso existente, sino que reprograma prácticas sociales, económicas y espaciales que antes funcionaban de forma separada.
 
 La ciudad deja de ser solo un lugar físico para convertirse en una interfaz. Calles, barrios y viviendas se transforman en datos manipulables, ordenables y comparables. El viaje, que tradicionalmente era una experiencia continua y narrativa, pasa a construirse a partir de elecciones modulares dentro de una base de datos: fechas, precios, puntuaciones y localización. El usuario ya no descubre la ciudad, sino que la navega.
+
+![image alt](https://github.com/Aitorsampedro/PEC3_Manovich_Reloaded/blob/8ecf4c78a18c1ff8c6e47ac5e3f107d492febb22/WhatsApp%20Image%202025-12-17%20at%2019.42.16%20(1).jpeg)
 
 Además, Airbnb introduce una nueva lógica de confianza basada en el software. La reputación ya no depende de instituciones consolidadas (hoteles, agencias, marcas), sino de sistemas algorítmicos de evaluación colectiva. Esta hibridación entre interacción social y cálculo automatizado redefine las relaciones entre desconocidos y legitima nuevas formas de economía colaborativa.
 
@@ -38,11 +43,13 @@ En definitiva, Airbnb ejemplifica la hibridación en su sentido más profundo: n
 
 Conqueror Virtual Challenges es una plataforma digital que propone retos deportivos virtuales, normalmente basados en recorrer una distancia concreta  real (el camino de Santiago, maratón de Atenas...) mediante actividad física real. El usuario registra sus entrenamientos, como caminar, correr o ir en bicicleta, y estos se traducen en un avance virtual dentro del reto. A cambio, obtiene recompensas simbólicas como medallas físicas, logros digitales y seguimiento visual del progreso.
 
-
+![image alt](https://github.com/Aitorsampedro/PEC3_Manovich_Reloaded/blob/8ecf4c78a18c1ff8c6e47ac5e3f107d492febb22/WhatsApp%20Image%202025-12-17%20at%2019.42.17%20(2).jpeg)
 
 ### Análisis de la hibridación
 
 Al participar en Conqueror, el esfuerzo físico real se convierte en datos. Cada paso, kilómetro o entrenamiento es capturado, procesado y visualizado por el software, transformando una actividad corporal continua en unidades medibles, acumulables y comparables. El ejercicio deja de ser solo una experiencia personal para integrarse en una narrativa digital.
+
+![image alt](https://github.com/Aitorsampedro/PEC3_Manovich_Reloaded/blob/8ecf4c78a18c1ff8c6e47ac5e3f107d492febb22/WhatsApp%20Image%202025-12-17%20at%2019.42.17%20(1).jpeg)
 
 Para mí, Conqueror es un claro ejemplo de hibridación porque combina las siguientes características:
 
@@ -54,7 +61,7 @@ Para mí, Conqueror es un claro ejemplo de hibridación porque combina las sigui
 
 - Redes sociales y comunidad:  Los rankings, retos compartidos y la posibilidad de comparar avances introducen una dimensión social y competitiva. El rendimiento individual se inserta en un contexto colectivo, donde el progreso puede mostrarse, compartirse y validarse.
 
-
+![image alt](https://github.com/Aitorsampedro/PEC3_Manovich_Reloaded/blob/8ecf4c78a18c1ff8c6e47ac5e3f107d492febb22/WhatsApp%20Image%202025-12-17%20at%2019.42.18.jpeg)
 
 
 
