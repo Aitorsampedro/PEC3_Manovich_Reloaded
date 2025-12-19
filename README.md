@@ -83,7 +83,7 @@ Así, tanto Airbnb como Conqueror ejemplifican un cambio clave: la realidad ya n
 
 ## Bibliografias y Referencias
 
-Manovich, L. (2013). El software toma el mando.
-Airbnb: https://www.airbnb.es/
-Conqueror: https://www.theconqueror.events/
-Indispensable para la realización de este documento: https://www.youtube.com/watch?v=8RPkIBYVNn0
+- Manovich, L. (2013). El software toma el mando.
+- Airbnb: https://www.airbnb.es/
+- Conqueror: https://www.theconqueror.events/
+- Indispensable para la realización de este documento: https://www.youtube.com/watch?v=8RPkIBYVNn0
