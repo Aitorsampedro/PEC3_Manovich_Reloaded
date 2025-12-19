@@ -73,3 +73,17 @@ El camino ya no es solo un trayecto físico, sino una interfaz. La distancia rec
 
 En definitiva, Conqueror ejemplifica la hibridación al fusionar deporte, gamificación y visualización de datos en un nuevo medio gobernado por el software. No se limita a registrar actividad física, sino que redefine cómo entendemos el esfuerzo, la motivación y la relación entre el cuerpo y lo digital.
 
+## Conclusión final
+
+En Airbnb, el software reconfigura el acto de viajar y habitar. El desplazamiento físico existe, pero está completamente mediado por bases de datos, filtros, algoritmos de recomendación y sistemas de reputación. El usuario  se enfrenta a la ciudad como un conjunto de opciones comparables y modulables. El viaje se diseña previamente en la interfaz y luego se ejecuta en el mundo real.
+
+En el caso de Conqueror Virtual Challenges, la lógica es inversa pero complementaria. Aquí la actividad física no desaparece, sino que es reinterpretada por el software. Caminar, correr o pedalear se convierten en datos que alimentan una narrativa digital, un recorrido simbólico y un sistema de recompensas. El cuerpo actúa en el mundo físico, pero su significado se construye en el entorno digital.
+
+Así, tanto Airbnb como Conqueror ejemplifican un cambio clave: la realidad ya no se vive al margen del software, sino a través de él. La experiencia se diseña primero como sistema y después se encarna en el mundo físico, confirmando que la hibridación actual no mezcla medios, sino que fusiona directamente la vida cotidiana con el funcionamiento interno del software.
+
+## Bibliografias y Referencias
+
+Manovich, L. (2013). El software toma el mando.
+Airbnb: https://www.airbnb.es/
+Conqueror: https://www.theconqueror.events/
+Indispensable para la realización de este documento: https://www.youtube.com/watch?v=8RPkIBYVNn0
